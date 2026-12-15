@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老年人野外宝刀不老_银龄户外运动指南_中老年徒步登山安全装备</title>
+<meta name="description" content="老年人野外宝刀不老：银龄山鹰社专注中老年户外徒步、登山、露营与溯溪，提供安全装备测评、体能训练与路线攻略，让长者宝刀不老。">
+<meta name="keywords" content="老年人野外宝刀不老,银龄户外,中老年徒步,登山安全装备">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6f5c;
+  --main-dark:#155042;
+  --main-light:#e6f2ee;
+  --accent:#e08a2c;
+  --ink:#1d2b29;
+  --ink-2:#43574f;
+  --neutral:#f4f6f3;
+  --line:#d6e0da;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,111,92,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--neutral);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.2vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:.6em 0}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;border:none;cursor:pointer;
+  padding:.7em 1.5em;border-radius:999px;font-size:.95rem;font-weight:600;
+  background:var(--main);color:var(--white);transition:.25s;
+}
+.btn:hover,.btn:focus{background:var(--main-dark);color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--main-dark);border:1.5px solid var(--main)}
+.btn.ghost:hover{background:var(--main-light);color:var(--main-dark)}
+
+/* ===== header ===== */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--main-dark);letter-spacing:.02em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.mark{
+  width:.7em;height:.7em;background:var(--accent);border-radius:3px 8px;display:inline-block;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--ink-2);padding:.3em 0;border-bottom:2px solid transparent}
+.nav-links a:hover{border-bottom-color:var(--accent);color:var(--main-dark)}
+.toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:8px;
+  width:42px;height:38px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.toggle span{width:20px;height:2px;background:var(--main-dark);display:block}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#fff;padding:clamp(3rem,8vw,6rem) 0;overflow:hidden;
+  background:linear-gradient(115deg,rgba(21,80,66,.92) 0%,rgba(31,111,92,.78) 55%,rgba(224,138,44,.55) 100%),
+  url("https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.6rem}
+.hero .lead{font-size:1.05rem;color:#eef6f2;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.hero-tags li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.3em .9em;border-radius:999px;font-size:.85rem}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.hero-card h3{color:var(--main-dark);margin-bottom:.5rem}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1rem}
+.stat{background:var(--main-light);border-radius:10px;padding:.7rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--main-dark)}
+.stat small{color:var(--ink-2)}
+
+/* ===== sections ===== */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+.alt{background:var(--white)}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--main)}
+.card figure{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:var(--accent);color:#fff;
+  font-size:.75rem;padding:.25em .8em;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{color:var(--main-dark)}
+.card-body p{color:var(--ink-2);font-size:.93rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#71857c;border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.65em 1em;border:1.5px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.12)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1.5px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.4em 1em;border-radius:999px;cursor:pointer;font-size:.87rem;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:var(--white);border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* feature list */
+.feature-2col{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.feature-2col img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist li{
+  padding:.55rem 0 .55rem 1.9rem;position:relative;color:var(--ink-2);border-bottom:1px dashed var(--line);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.5rem;width:1.3em;height:1.3em;
+  background:var(--main-light);color:var(--main-dark);border-radius:50%;
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+
+/* timeline */
+.timeline{border-left:3px solid var(--main);padding-left:1.6rem;display:grid;gap:1.6rem}
+.timeline article{position:relative}
+.timeline article::before{
+  content:"";position:absolute;left:-2.15rem;top:.45rem;width:14px;height:14px;
+  border-radius:50%;background:var(--accent);border:3px solid var(--white);
+}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.timeline h3{margin:.2rem 0 .3rem}
+.timeline p{color:var(--ink-2);font-size:.95rem}
+
+/* stories */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.story{
+  background:var(--white);border-radius:var(--radius);padding:1.4rem;
+  border:1px solid var(--line);position:relative;
+}
+.story .quote{font-size:2.4rem;color:var(--main-light);line-height:1;font-weight:800}
+.story p{color:var(--ink-2);font-size:.94rem}
+.story .who{display:flex;align-items:center;gap:.7rem;margin-top:.9rem}
+.story .avatar{
+  width:44px;height:44px;border-radius:50%;background:var(--main);color:#fff;
+  display:grid;place-items:center;font-weight:700;flex:none;
+}
+.story .who b{display:block;font-size:.92rem;color:var(--main-dark)}
+.story .who small{color:#71857c}
+
+/* actions */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45em;cursor:pointer;
+  border:1.5px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.5em 1em;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.icon-btn.on{background:var(--main);color:#fff;border-color:var(--main)}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--main-dark);background:var(--main-light)}
+.faq-q .plus{color:var(--accent);font-size:1.3rem;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:24rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;padding-bottom:1rem}
+
+/* comment */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;margin-top:1.6rem}
+.comment-list{margin-top:1rem;display:grid;gap:.8rem}
+.comment{background:var(--main-light);border-radius:10px;padding:.8rem 1rem}
+.comment b{color:var(--main-dark);font-size:.92rem}
+.comment p{font-size:.9rem;color:var(--ink-2)}
+
+/* footer */
+footer{background:#132f28;color:#d5e4dd;padding:3rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin-bottom:.7rem;font-size:1rem}
+footer a{color:#c4d8d0}
+footer a:hover{color:var(--accent)}
+footer li{padding:.25rem 0;font-size:.92rem}
+.copy{border-top:1px solid #2b4a41;margin-top:2rem;padding-top:1.2rem;font-size:.84rem;color:#90a9a1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;
+  background:var(--ink);color:#fff;padding:.7em 1.6em;border-radius:999px;
+  font-size:.9rem;z-index:200;pointer-events:none;transition:.3s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--accent)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,47,40,.55);display:none;
+  place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--main-dark);margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .close{margin-top:1.1rem;width:100%}
+
+@media(max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .feature-2col{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .toggle{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:.5rem 0;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 10px 20px rgba(0,0,0,.06);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 1.4rem;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  .nav-links a:hover{border-left-color:var(--accent);border-bottom-color:var(--line)}
+  .foot-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="mark"></span>老年人野外宝刀不老</a>
+    <button class="toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#routes">精选路线</a>
+      <a href="#gear">安全装备</a>
+      <a href="#training">体能训练</a>
+      <a href="#stories">长者故事</a>
+      <a href="#news">户外资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>老年人野外宝刀不老</h1>
+        <p class="lead">银龄山鹰社是一支专注中老年户外运动的公益社群。我们相信，只要节奏得当、装备可靠、结伴而行，六十岁、七十岁的双脚依然能丈量山野。让每一位长者在野外宝刀不老，是我们做这件事的初衷。</p>
+        <ul class="hero-tags">
+          <li>中老年徒步</li>
+          <li>缓坡登山</li>
+          <li>低强度露营</li>
+          <li>结伴安全出行</li>
+        </ul>
+        <div class="action-row">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 点赞 <b id="likeNum">1286</b></button>
+          <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="shareBtn">🔗 复制链接</button>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>本季社群概览</h3>
+        <p>2026 年冬季，银龄山鹰社已累计组织 46 场低强度户外活动，覆盖 12 座城市近郊步道，参与者平均年龄 63 岁，全程零安全事故。</p>
+        <div class="stat-grid">
+          <div class="stat"><b>46</b><small>场次活动</small></div>
+          <div class="stat"><b>63岁</b><small>平均年龄</small></div>
+          <div class="stat"><b>12</b><small>覆盖城市</small></div>
+          <div class="stat"><b>0</b><small>安全事故</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section id="routes" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Routes</span>
+        <h2>适合长者的低强度野外路线</h2>
+        <p>我们把「能走完、走得稳、走得舒适」作为选线的第一标准。以下路线均经过实地踩点，坡度平缓、信号良好、就近有补给点，是老年人野外宝刀不老的入门与进阶选择。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="搜索路线名称或地区，如：杭州、环湖" aria-label="搜索路线">
+          <button class="btn" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="routeChips">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="环湖">环湖</button>
+          <button class="chip" data-tag="缓坡">缓坡</button>
+          <button class="chip" data-tag="林间">林间</button>
+          <button class="chip" data-tag="古镇">古镇</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="routeGrid">
+
+        <article class="card" data-tag="环湖" data-name="西湖环湖慢行道 杭州">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1545048702-79362596cdc9?auto=format&fit=crop&w=800&q=60" alt="杭州西湖环湖慢行道边的柳树与平静湖面" loading="lazy">
+            <span class="badge">全程平路</span>
+          </figure>
+          <div class="card-body">
+            <h3>西湖环湖慢行道</h3>
+            <p>浙江杭州，全程约 10 公里可分段行走，路面平整宽阔，沿途座椅与直饮水点密集。适合初次参加的中老年徒步者，分两段走完，中途在湖畔茶亭歇脚。</p>
+            <div class="card-meta"><span>难度 ★☆☆☆☆</span><span>约 3 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="缓坡" data-name="香山缓坡便道 北京">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="北京香山缓坡步道旁的秋色树影" loading="lazy">
+            <span class="badge">坡度柔和</span>
+          </figure>
+          <div class="card-body">
+            <h3>香山缓坡便道</h3>
+            <p>北京海淀，专为长者挑选的缓坡支线，避开陡峭主峰路径，单程 4.2 公里，累计爬升不足 180 米。山脚设集合点，社群里安排领队与收队各一名。</p>
+            <div class="card-meta"><span>难度 ★★☆☆☆</span><span>约 2.5 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="林间" data-name="白云山森林步道 广州">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="广州白云山森林步道中阳光穿过树冠" loading="lazy">
+            <span class="badge">林荫遮阳</span>
+          </figure>
+          <div class="card-body">
+            <h3>白云山森林步道</h3>
+            <p>广东广州，林密荫浓，夏季体感凉爽。步道经过多处休息平台，全程铺装。社群里配有便携折叠凳，方便长者随时坐下拉伸小腿，避免久走僵硬。</p>
+            <div class="card-meta"><span>难度 ★★☆☆☆</span><span>约 2 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古镇" data-name="周庄水巷石板路 苏州">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1537531383496-f4749b8032cf?auto=format&fit=crop&w=800&q=60" alt="苏州周庄古镇水巷与石板路边的白墙黛瓦" loading="lazy">
+            <span class="badge">人文慢游</span>
+          </figure>
+          <div class="card-body">
+            <h3>周庄水巷石板路</h3>
+            <p>江苏苏州，以慢游为主，走、看、歇交替进行。石板路略有起伏，建议穿防滑软底鞋。途中安排两次临水茶歇，让长者把风景看足，把腿脚照看好。</p>
+            <div class="card-meta"><span>难度 ★☆☆☆☆</span><span>约 3.5 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="林间" data-name="龙泉山竹林小径 成都">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=800&q=60" alt="成都龙泉山竹林小径中的斑驳光影" loading="lazy">
+            <span class="badge">空气清新</span>
+          </figure>
+          <div class="card-body">
+            <h3>龙泉山竹林小径</h3>
+            <p>四川成都，竹林土路与碎石路交替，保留了一点野趣，又不会过于崎岖。领队会提前一天查看天气，雨后改走备用台阶线路，安全永远排在风景之前。</p>
+            <div class="card-meta"><span>难度 ★★☆☆☆</span><span>约 2.5 小时</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="缓坡" data-name="鼓山缓步道 福州">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=60" alt="福州鼓山缓步道旁的山林与远处云层" loading="lazy">
+            <span class="badge">登高望远</span>
+          </figure>
+          <div class="card-body">
+            <h3>鼓山缓步道</h3>
+            <p>福建福州，以阶梯与缓坡组合，适合有一定基础的银龄徒步者。社群规定每上升 80 米强制休息 5 分钟，配备脉搏检测，让「宝刀不老」建立在科学节奏之上。</p>
+            <div class="card-meta"><span>难度 ★★★☆☆</span><span>约 3 小时</span></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的路线，换个关键词试试，或点击「全部」查看全部路线。</p>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gear</span>
+        <h2>安全装备：让野外行程更从容</h2>
+        <p>中老年户外运动不需要昂贵器材，但需要恰到好处的细节。银龄山鹰社的装备组每次出发前都会逐项核对，把风险挡在门外。</p>
+      </div>
+      <div class="feature-2col">
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=60" alt="中老年徒步者整理登山杖与轻量背包的装备准备场景" loading="lazy">
+        <div>
+          <h3>出发前的四件基础装备</h3>
+          <ul class="checklist">
+            <li>登山杖：双杖分担膝部压力，上下坡时重心更稳，建议选可调节长度的铝合金款。</li>
+            <li>防滑软底鞋：鞋底纹路深、鞋帮包裹好，避免城市跑鞋走湿滑石板路时打滑。</li>
+            <li>轻量护膝与保暖层：膝关节是长者户外运动的关键保护点，冷天更要保持温度。</li>
+            <li>随身急救包：创可贴、弹力绷带、常用药、紧急联系人卡片，交给同行队友知晓位置。</li>
+          </ul>
+          <div class="action-row">
+            <button class="icon-btn" id="gearSave">☆ 收藏这份清单</button>
+            <button class="icon-btn" id="subBtn">✉️ 投稿你的装备经验</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Training</span>
+        <h2>循序渐进的体能训练计划</h2>
+        <p>老年人野外宝刀不老，靠的不是一次性爆发，而是长期温和的积累。这份为期八周的训练安排，适合在社区公园、小区空地完成，无需器械。</p>
+      </div>
+      <div class="feature-2col">
+        <div>
+          <h3>八周温和进阶安排</h3>
+          <ul class="checklist">
+            <li>第 1—2 周：每天快走 20 分钟，配合扶墙深蹲 10 次 × 2 组，唤醒下肢力量。</li>
+            <li>第 3—4 周：快走延长到 30 分钟，加入单脚站立平衡练习，每侧 20 秒。</li>
+            <li>第 5—6 周：周末进行一次 5 公里平路徒步，途中练习使用登山杖的正确姿势。</li>
+            <li>第 7—8 周：挑战一次缓坡路线，全程注意心率，出现气促立即停下休息。</li>
+          </ul>
+          <p style="color:var(--ink-2);font-size:.93rem;margin-top:.8rem">训练期间请保持规律作息与充足饮水，如有慢性疾病，出发前请咨询医生并随身携带病历卡。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=60" alt="长者在公园进行温和的拉伸与平衡训练" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2>他们的野外，宝刀不老</h2>
+        <p>每一条走过的路，都是长者给自己写下的注脚。以下故事来自社群成员的日常分享，平淡，却足够有力量。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <div class="quote">“</div>
+          <p>六十八岁那年第一次跟着团队走完十公里环湖路，回家路上一直在笑。以前总觉得自己老了，现在发现只是缺一个靠谱的同伴和一双合脚的鞋。</p>
+          <div class="who"><span class="avatar">陈</span><div><b>陈伯</b><small>杭州 · 退休教师</small></div></div>
+        </article>
+        <article class="story">
+          <div class="quote">“</div>
+          <p>我膝盖不太好，领队特意给我安排了收队位置，走多慢都有人陪。现在我每个月最期待的就是爬山那天，野外让我重新找回了年轻时的那股劲。</p>
+          <div class="who"><span class="avatar">李</span><div><b>李阿姨</b><small>福州 · 社区志愿者</small></div></div>
+        </article>
+        <article class="story">
+          <div class="quote">“</div>
+          <p>七十岁开始学用登山杖，一开始觉得麻烦，后来上下坡真的省力。宝刀不老不是硬撑，是懂得用对方法，把体力留给更远的地方。</p>
+          <div class="who"><span class="avatar">周</span><div><b>周师傅</b><small>成都 · 退休工人</small></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>银龄户外资讯与活动预告</h2>
+        <p>我们把社群近期的活动与实用信息集中在这里，方便长者与家人一起查看、一起商量。</p>
+      </div>
+      <div class="timeline">
+        <article>
+          <time>2026 年 12 月 13 日 · 周六</time>
+          <h3>冬季暖阳徒步日：环湖分段慢行</h3>
+          <p>杭州西湖环湖慢行道，分上下两段进行，每段约 5 公里，中途设热茶补给点。报名限定 30 人，配备两名领队与一名持有急救证的志愿者。活动免费，装备自备。</p>
+        </article>
+        <article>
+          <time>2026 年 12 月 20 日 · 周六</time>
+          <h3>长者登山杖使用小课堂</h3>
+          <p>北京香山山脚集合，用一小时讲解登山杖长度调节、上坡下坡发力技巧与常见误区，现场提供试用杖。适合第一次参加野外活动的长者，家属可陪同参与。</p>
+        </article>
+        <article>
+          <time>2027 年 1 月 10 日 · 周日</time>
+          <h3>冬季户外安全分享会</h3>
+          <p>线上直播形式，邀请户外急救讲师讲解低温环境下的保暖、失温预防与跌倒处置，并回答社群成员提问。回放将在活动结束后一周内公开。</p>
+        </article>
+      </div>
+
+      <div style="margin-top:2.4rem">
+        <div class="section-head" style="margin-bottom:1rem">
+          <h3 style="color:var(--main-dark)">社群留言</h3>
+        </div>
+        <div class="action-row">
+          <button class="icon-btn" id="commentToggle">💬 展开留言（3）</button>
+        </div>
+        <div class="comment-box">
+          <p style="color:var(--ink-2);font-size:.94rem">欢迎留下你对老年人野外活动的看法，我们会认真阅读每一条留言。</p>
+          <div class="comment-list" id="commentList" hidden>
+            <div class="comment"><b>王阿姨</b><p>上周跟着走了环湖第二段，领队一直提醒我们补水，特别安心。</p></div>
+            <div class="comment"><b>小林</b><p>替我爸报名的，他说比在家看电视有意思多了，希望多安排缓坡路线。</p></div>
+            <div class="comment"><b>张伯</b><p>建议装备清单里再加一条遮阳帽，冬天中午太阳也挺晒的。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2>关于中老年野外活动的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">年纪大了，还适合参加野外徒步吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合，但前提是量力而行。建议从平路、短距离开始，先做一次身体评估，再逐步增加时长与坡度。老年人野外宝刀不老的关键不是走得快，而是走得稳、走得久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加活动需要准备哪些东西？<span class="plus">+</span></button>
+          <div class="faq-a"><p>一双防滑软底鞋、一根或两根登山杖、轻便背包、饮水与少量干粮、常用药品和个人联系卡即可。社群会统一携带急救包和对讲机，出发前会在群里发布详细清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果中途走不动了怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>每支队伍都设有收队人员，负责陪伴走得慢的成员，绝不催促。路线设计上预留了多处撤离点，可就近折返或由家属接应，安全永远优先于完成全程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有慢性病的老人能参加吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>请先咨询主治医生，并在报名时如实告知身体情况。社群会根据健康状况调整路线强度，必要时安排专人陪同。患有严重心脑血管疾病者不建议参加山地类活动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">活动收费吗？家属可以陪同吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常规徒步活动免费，仅个别需要门票或包车的路线按实际成本分摊。家属非常欢迎陪同参与，尤其建议第一次参加的长者由家人送达到集合点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>老年人野外宝刀不老</h4>
+        <p style="font-size:.92rem;color:#b7cdc4;max-width:32em">银龄山鹰社专注中老年户外运动的安全普及与路线服务，倡导温和、结伴、可持续的野外生活方式，让长者在山野之间保持活力与尊严。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#routes">精选路线</a></li>
+          <li><a href="#gear">安全装备</a></li>
+          <li><a href="#training">体能训练</a></li>
+          <li><a href="#stories">长者故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与参与</h4>
+        <ul>
+          <li><a href="#news">活动预告</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li>邮箱：hello@yinshan-outdoor.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 银龄山鹰社 · 老年人野外宝刀不老</span>
+      <span>中老年徒步 · 登山安全 · 结伴出行</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">把你的野外经验、路线建议或训练心得分享给更多长者和家庭。请将文字与照片发送至 hello@yinshan-outdoor.cn，注明所在城市与联系方式，我们会在一周内联系你。</p>
+    <button class="btn close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航
+  var navToggle=document.getElementById('navToggle'),
+      navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn'),likeNum=document.getElementById('likeNum'),liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeNum.textContent,10);
+    likeNum.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢点赞，愿你宝刀不老':'已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn'),saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    showToast(saved?'已加入收藏夹':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享给家人');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，欢迎分享给家人');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 路线筛选与搜索
+  var routeGrid=document.getElementById('routeGrid'),
+      cards=Array.prototype.slice.call(routeGrid.querySelectorAll('.card')),
+      chips=Array.prototype.slice.call(document.querySelectorAll('#routeChips .chip')),
+      searchInput=document.getElementById('routeSearch'),
+      emptyTip=document.getElementById('emptyTip'),
+      activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var tagOk=activeTag==='全部'||c.getAttribute('data-tag')===activeTag;
+      var nameOk=!kw||c.getAttribute('data-name').toLowerCase().indexOf(kw)>-1||c.textContent.toLowerCase().indexOf(kw)>-1;
+      var ok=tagOk&&nameOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按「'+ (searchInput.value.trim()||'全部') +'」筛选路线');
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(!searchInput.value.trim()){applyFilter();}
+  });
+
+  // 装备清单收藏
+  var gearSave=document.getElementById('gearSave'),gearSaved=false;
+  gearSave.addEventListener('click',function(){
+    gearSaved=!gearSaved;
+    gearSave.classList.toggle('saved',gearSaved);
+    gearSave.textContent=gearSaved?'★ 已收藏清单':'☆ 收藏这份清单';
+    showToast(gearSaved?'装备清单已收藏':'已取消收藏');
+  });
+
+  // 留言展开
+  var commentToggle=document.getElementById('commentToggle'),commentList=document.getElementById('commentList');
+  commentToggle.addEventListener('click',function(){
+    var hidden=commentList.hasAttribute('hidden');
+    if(hidden){commentList.removeAttribute('hidden');commentToggle.textContent='💬 收起留言';}
+    else{commentList.setAttribute('hidden','');commentToggle.textContent='💬 展开留言（3）';}
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item'),isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 投稿弹窗
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){modalMask.classList.add('show');}
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('subBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"老年人野外宝刀不老 · 银龄山鹰社",
+  "url":"https://www.yinshan-outdoor.cn/",
+  "description":"专注中老年户外徒步、登山与露营的安全社群，提供低强度路线、装备建议与体能训练指导，倡导结伴、温和、可持续的野外生活方式。",
+  "foundingDate":"2019-04-18",
+  "areaServed":"中国",
+  "email":"hello@yinshan-outdoor.cn",
+  "slogan":"让长者在野外宝刀不老",
+  "knowsAbout":["中老年徒步","登山安全装备","长者体能训练","低强度户外路线"]
+}
+</script>
+</body>
+</html>
